@@ -1,0 +1,707 @@
+Incremental lake build record / final successful invocation at each step
+
+[03]
+✔ [5883/5887] Built Hilbert21.DiskPicard (2.9s)
+✔ [5885/5887] Built Hilbert21 (1.6s)
+Build completed successfully (5887 jobs).
+
+[06]
+✔ [5885/5889] Built Hilbert21.RationalData (6.4s)
+✔ [5887/5889] Built Hilbert21 (1.0s)
+Build completed successfully (5889 jobs).
+
+[07]
+✔ [5887/5891] Built Hilbert21.LogFactor (2.9s)
+✔ [5889/5891] Built Hilbert21 (1.0s)
+Build completed successfully (5891 jobs).
+
+[09]
+✔ [5893/5897] Built Hilbert21.Growth (1.8s)
+✔ [5895/5897] Built Hilbert21 (1.1s)
+Build completed successfully (5897 jobs).
+
+[11]
+✔ [5895/5899] Built Hilbert21.LeadingBasis (1.9s)
+✔ [5897/5899] Built Hilbert21 (902ms)
+Build completed successfully (5899 jobs).
+
+[04]
+✔ [5897/5901] Built Hilbert21.HalfPlane (2.9s)
+✔ [5899/5901] Built Hilbert21 (741ms)
+Build completed successfully (5901 jobs).
+
+[10]
+✔ [5899/5903] Built Hilbert21.ColumnOrders (1.7s)
+✔ [5901/5903] Built Hilbert21 (850ms)
+Build completed successfully (5903 jobs).
+
+[12]
+✔ [5901/5905] Built Hilbert21.MinorRatio (1.1s)
+✔ [5903/5905] Built Hilbert21 (924ms)
+Build completed successfully (5905 jobs).
+
+[05]
+✔ [5903/5907] Built Hilbert21.Transport (1.2s)
+✔ [5905/5907] Built Hilbert21 (783ms)
+Build completed successfully (5907 jobs).
+
+[08]
+✔ [5905/5909] Built Hilbert21.LocalGauge (1.3s)
+✔ [5907/5909] Built Hilbert21 (1.2s)
+Build completed successfully (5909 jobs).
+
+[13]
+✔ [5907/5911] Built Hilbert21.ThreeCharts (3.7s)
+✔ [5909/5911] Built Hilbert21 (1.7s)
+Build completed successfully (5911 jobs).
+
+[14]
+✔ [5915/5919] Built Hilbert21.Obstruction (229s)
+✔ [5917/5919] Built Hilbert21 (3.4s)
+Build completed successfully (5919 jobs).
+
+Second pass / clean project tree, prebuilt dependencies, LEAN_NUM_THREADS=1
+python3 scripts/audit.py
+Token scan: 25 files, 5 forbidden words, 0 matches
+  scanned .github/workflows/ci.yml
+  scanned .gitignore
+  scanned ARCHITECTURE.md
+  scanned Hilbert21/ColumnOrders.lean
+  scanned Hilbert21/DiskPicard.lean
+  scanned Hilbert21/Growth.lean
+  scanned Hilbert21/HalfPlane.lean
+  scanned Hilbert21/LeadingBasis.lean
+  scanned Hilbert21/LocalGauge.lean
+  scanned Hilbert21/LogFactor.lean
+  scanned Hilbert21/MatrixCalculus.lean
+  scanned Hilbert21/MinorRatio.lean
+  scanned Hilbert21/Obstruction.lean
+  scanned Hilbert21/Problem.lean
+  scanned Hilbert21/RationalData.lean
+  scanned Hilbert21/ThreeCharts.lean
+  scanned Hilbert21/Transport.lean
+  scanned Hilbert21.lean
+  scanned LICENSE
+  scanned README.md
+  scanned audit_log.txt
+  scanned lake-manifest.json
+  scanned lakefile.toml
+  scanned lean-toolchain
+  scanned scripts/audit.py
+Mathlib lock: v4.37.0 b19a33db3379b26e9dd8e640ee93c4f0548fca0a
+Lake version 5.0.0-src+8ace68f (Lean version 4.37.0)
+Lean (version 4.37.0, x86_64-unknown-linux-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+Wave 1 hashes and 14-module dependency graph: PASS
+Hilbert21/ColumnOrders.lean: 179 lines, 10 declarations {'def': 2, 'theorem': 6, 'structure': 2}
+  sha256 b30edbb71be95c7f269387920213468944d972a41078b6af108a0d182b09b3ed
+Hilbert21/DiskPicard.lean: 162 lines, 7 declarations {'structure': 1, 'theorem': 6}
+  sha256 b7e93e4cdf59fad2f5f0b28ddbacf48eae2190134eb92b5f4337364b78593032
+Hilbert21/Growth.lean: 138 lines, 8 declarations {'def': 1, 'structure': 1, 'theorem': 6}
+  sha256 da6168ac8b44d4a997612b1dce53951a5d8396c5ca615963a0cf9e195eb9207c
+Hilbert21/HalfPlane.lean: 144 lines, 16 declarations {'def': 6, 'theorem': 9, 'structure': 1}
+  sha256 969b645bccc9a8e0daa4ade01fbf32b559a065c71ae1f22687f0e292c4036cd9
+Hilbert21/LeadingBasis.lean: 147 lines, 3 declarations {'def': 1, 'theorem': 2}
+  sha256 8af2a9dfb9417224edd6daf01bda3b0c3eebb01c3c0fdf66b19e584e0b175ebf
+Hilbert21/LocalGauge.lean: 119 lines, 9 declarations {'def': 3, 'structure': 2, 'theorem': 4}
+  sha256 342249e90c70b86d31edb9a55ae5cfe21196212fbb8e4f97516967f13b05c1ec
+Hilbert21/LogFactor.lean: 143 lines, 24 declarations {'def': 5, 'theorem': 19}
+  sha256 b304ec3994f6dfcb229f22927207d918258a40d5e4ea691300015e9b286ed80b
+Hilbert21/MatrixCalculus.lean: 1100 lines, 191 declarations {'abbrev': 2, 'def': 7, 'theorem': 182}
+  sha256 4e70a4981dab9b739345bbf7e862784001c956ca7b1a92c7b25eef6c9f512e41
+Hilbert21/MinorRatio.lean: 51 lines, 6 declarations {'def': 1, 'theorem': 5}
+  sha256 fffd172ce24baa80f5df99cd9d3b815315cfe4c1a67b005c34bcc73f55c08fa8
+Hilbert21/Obstruction.lean: 170 lines, 9 declarations {'def': 1, 'theorem': 8}
+  sha256 51f75667b89f3091ed4eedd8f564fb3271a246ce589dbad485c1e2f5d2bcefee
+Hilbert21/Problem.lean: 1434 lines, 201 declarations {'def': 22, 'structure': 8, 'theorem': 171}
+  sha256 faa6b46fd5ca17ebc853c4c3c685a5a213bc807b68f5f760e205057703034165
+Hilbert21/RationalData.lean: 92 lines, 8 declarations {'def': 4, 'structure': 1, 'theorem': 3}
+  sha256 4c2bebe4c6d6e2275e81c18ba53a51c2fbcf4dcaa045e4883d760e96ac7b82e5
+Hilbert21/ThreeCharts.lean: 319 lines, 19 declarations {'def': 8, 'theorem': 10, 'structure': 1}
+  sha256 aa040057bf4e72c350e2f62b9b154d3f1f405bae284d81bbb406a122411d5bc4
+Hilbert21/Transport.lean: 97 lines, 5 declarations {'def': 1, 'structure': 1, 'theorem': 3}
+  sha256 943003fad8bcd48466c066a73bbc89848cb5cce96a4f2a40206437b9b92c6dda
+Hilbert21.lean: 16 lines, 0 declarations {}
+  sha256 6ebeeb5933bc1c265c318ebca45a4f1fc5ff162b60fb4a0723f6e8ac4258edcc
+Total declarations: 516 {'def': 62, 'theorem': 434, 'structure': 18, 'abbrev': 2}
+✔ [5259/5268] Built Hilbert21.MatrixCalculus (7.4s)
+✔ [5266/5290] Built Hilbert21.Problem (6.8s)
+✔ [5873/5888] Built Hilbert21.RationalData (7.2s)
+✔ [5879/5908] Built Hilbert21.LogFactor (3.6s)
+✔ [5882/5908] Built Hilbert21.LeadingBasis (1.9s)
+✔ [5883/5908] Built Hilbert21.MinorRatio (1.1s)
+✔ [5895/5919] Built Hilbert21.LocalGauge (1.5s)
+✔ [5899/5919] Built Hilbert21.Growth (1.6s)
+✔ [5900/5919] Built Hilbert21.DiskPicard (1.8s)
+✔ [5905/5919] Built Hilbert21.ColumnOrders (2.4s)
+✔ [5906/5919] Built Hilbert21.HalfPlane (5.1s)
+✔ [5911/5919] Built Hilbert21.Transport (37s)
+✔ [5913/5919] Built Hilbert21.ThreeCharts (18s)
+✔ [5915/5919] Built Hilbert21.Obstruction (5.5s)
+✔ [5917/5919] Built Hilbert21 (10s)
+Build completed successfully (5919 jobs).
+lake build wall time: 120.49 s
+  Hilbert21.Problem: 318 kernel constants
+  Hilbert21.MatrixCalculus: 203 kernel constants
+  Hilbert21.DiskPicard: 21 kernel constants
+  Hilbert21.RationalData: 31 kernel constants
+  Hilbert21.LogFactor: 32 kernel constants
+  Hilbert21.Growth: 16 kernel constants
+  Hilbert21.LeadingBasis: 4 kernel constants
+  Hilbert21.HalfPlane: 41 kernel constants
+  Hilbert21.ColumnOrders: 34 kernel constants
+  Hilbert21.MinorRatio: 7 kernel constants
+  Hilbert21.Transport: 18 kernel constants
+  Hilbert21.LocalGauge: 30 kernel constants
+  Hilbert21.ThreeCharts: 40 kernel constants
+  Hilbert21.Obstruction: 17 kernel constants
+  Hilbert21: 0 kernel constants
+Lean.collectAxioms including generated constants: 812 PASS
+Client examples checked: 16
+'Hilbert21.ColForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.colFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.colResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.orderLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.UpperJordan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.OrderRecurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.residual_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.residual_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.columnOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.Frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.Frame.diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.Picard.iterates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.Picard.primitive_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.Picard.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.diskPicard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.diskFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.punct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.ScaledSystem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.punct_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.timeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.radialPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.punct_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.radialBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.regularize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.Side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.GoodDisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.sideDisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.frameComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.Frame.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.DiskBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.DiskBranch.domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.DiskBranch.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.DiskBranch.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.DiskBranch.cover_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.DiskBranch.cover_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.DiskBranch.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.DiskBranch.glue_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.DiskBranch.glue_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.halfPlaneFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.leadD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.leadUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.leadingBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.Pd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.ScaledAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LocalJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.patched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.GaugeFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.jump_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.patchLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.gauge_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.localGauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.period_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.nilExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.nilExp_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.nilExp_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.nilExp_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.logFactor_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.logFactor_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.logFactor_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.logFactor_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.logFactor_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.logFactor_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.nilExp_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.logFactor_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.logBranchUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.logBranchLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.logBranchJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.logBranchRight_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.logBranchNeg_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.logBranchUpper_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.logBranchLower_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.Mat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.Vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matOfCols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matOfCols_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.col_matOfCols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matOfCols_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matColsEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matColsEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matColsEquiv_symm_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousOn_mat_entry_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousOn_mat_col_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousAt_mat_entry_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousAt_mat_col_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousWithinAt_mat_entry_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousWithinAt_mat_col_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousOn_mat_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousOn_mat_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousOn_matOfCols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousOn_mat_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousOn_mat_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_col_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_col_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_entry_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_matOfCols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_entry_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_matOfCols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableAt_mat_col_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableAt_mat_entry_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableWithinAt_mat_col_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableWithinAt_mat_entry_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_mat_col_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_mat_entry_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_mat_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_mat_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_matOfCols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.deriv_mat_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.deriv_mat_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.derivWithin_mat_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.derivWithin_mat_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_mat_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_mat_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_mat_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_smul_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_smul_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_mat_smul_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_const_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_const_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_mat_const_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_mat_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_mat_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_mul_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_mul_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_mat_mul_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_mat_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_mulVec_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_const_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_mulVec_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_const_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_ode_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_ode_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_matOfCols_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_ode_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_ode_mul_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_ode_mul_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_comp_of_mapsTo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_ode_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_ode_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_comp_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_comp_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.deriv_mat_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.deriv_mat_gauge_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_isUnit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_inv_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_mul_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_left_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_inv_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_det_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasFDerivAt_mat_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_mat_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_inverse_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_dual_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_solution_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousOn_mat_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_const_of_deriv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.dual_mul_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.dual_mul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.dual_solution_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.solution_ratio_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.solution_eq_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.solution_eqOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_const_on_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.dual_mul_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.solution_in_frame_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_norm_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_norm_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_norm_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_norm_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_norm_mulVec_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_norm_entry_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.vec_norm_entry_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.vec_norm_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_norm_col_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_norm_le_of_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_norm_le_of_cols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_norm_mul_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_norm_sub_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_norm_gauge_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_norm_gauge_diff_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_norm_log_deriv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_norm_deriv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_bounded_on_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_bounded_on_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_inv_bounded_on_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_two_sided_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.coefficient_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.coefficient_differentiableOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.coefficient_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.coefficient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.coefficient_bound_closedBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.coefficient_bound_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.coefficient_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.coefficient_norm_le_of_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.coefficient_norm_le_of_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.minor2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.leadingMinor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.minor2_eq_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.minor2_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.minor2_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.leadingMinor_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.minor2_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.leadingMinor_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_det_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.minor2_matOfCols_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.det_matOfCols_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.minor2_mul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.exists_minor2_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_trace_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.mat_trace_intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousOn_minor2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousOn_leadingMinor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousAt_minor2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousAt_leadingMinor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousOn_mat_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousOn_mat_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousAt_mat_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.continuousAt_mat_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.minor2Direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.detDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.detDirection_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_minor2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_minor2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_leadingMinor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_leadingMinor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_minor2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_leadingMinor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_mat_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.det_by_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_mat_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivWithinAt_mat_det_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.hasDerivAt_mat_det_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.differentiableOn_minor2_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.deriv_minor2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.deriv_leadingMinor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.deriv_mat_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.deriv_mat_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.ratio_mul_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.ratio_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.ratio_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.ratio_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.ratio_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LocalLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.jordanRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.trace_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.chartLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.fillFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.infinityConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.trace_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.bolibrukh_noRealization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.strongRiemannHilbert_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.InPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PreservesPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PreservesPlane.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PreservesPlane.mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.preservesPlane_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.preservesPlane_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PreservesPlane.col_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PreservesPlane.col_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PreservesPlane.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.firstMinor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.topDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.bottomDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.topDet_eq_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.firstMinor_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.topDet_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.topDet_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PreservesPlane.det_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.CompatibleMonodromy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.CompatibleMonodromy.loopProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.CompatibleMonodromy.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.CompatibleMonodromy.invA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.CompatibleMonodromy.invB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.CompatibleMonodromy.invC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.CompatibleMonodromy.invAB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.CompatibleMonodromy.det_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.compatibleMonodromy_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.T_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.T_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SingleBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SingleBlock.ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.CompatibleData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PlaneTransition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PlaneTransition.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PlaneTransition.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PlaneTransition.isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PlaneTransition.bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PlaneTransition.det_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PlaneTransition.minor_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PlaneTransition.ratio_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.CompatibleData.transitionA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.CompatibleData.transitionB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.CompatibleData.transitionC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.CompatibleData.transitionAB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.CompatibleData.transitionInvA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.CompatibleData.transitionInvB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.CompatibleData.transitionInvC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.CompatibleData.transition_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matA_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matB_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matC_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matA_topDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matB_topDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matC_topDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matA_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matB_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matC_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matAB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matABC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matABC_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matCAB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matBCA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matAB_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matA_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matB_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matC_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.T_matA_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.T_matB_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.T_matC_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.T_matA_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.T_matB_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.T_matC_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.T_matA_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.T_matB_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.T_matC_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.T_matA_cube_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.T_matB_cube_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.T_matC_cube_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matA_singleBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matB_singleBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matC_singleBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.matABC_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.fuchs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.Ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.segPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.AvoidsPoles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.segCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PolygonalTransport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.l' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.m' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LoopTransport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LoopRealization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.NoRealization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.segPoint_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.segPoint_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.segPoint_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.segPoint_def' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.segPoint_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.segPoint_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.segPoint_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.fuchs_continuousAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.segCoeff_continuousAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.AvoidsPoles.continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.AvoidsPoles.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.AvoidsPoles.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.AvoidsPoles.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.avoidsPoles_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.avoidsPoles_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.avoidsPoles_to_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.avoids_ul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.avoids_um' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.avoids_ur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.avoids_ld' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.avoids_md' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.avoids_rd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.prescribed_edges_avoid_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.prescribed_loops_avoid_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.differentiableOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.continuous_rhs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.hasDeriv_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.hasDeriv_finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.hasDerivWithinAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.of_hasDerivWithinAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.mul_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.vanishes_of_start_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.eqOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.of_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport.avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport.mul_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport.of_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.reparam_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.reparam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.transport_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport.reverse_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport.unique_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport.stationary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport.join_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport.split_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PolygonalTransport.nil_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PolygonalTransport.cons_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PolygonalTransport.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PolygonalTransport.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PolygonalTransport.append_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PolygonalTransport.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PolygonalTransport.reverse_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PolygonalTransport.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PolygonalTransport.unique_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PolygonalTransport.mul_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PolygonalTransport.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PolygonalTransport.backtrack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PolygonalTransport.backtrack_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PolygonalTransport.cancel_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport.comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport.comp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport.subdivision_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LoopTransport.edges_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LoopTransport.comparison_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LoopTransport.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LoopTransport.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LoopTransport.unique_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LoopTransport.mul_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LoopTransport.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LoopTransport.self_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LoopTransport.compose_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LoopRealization.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LoopRealization.product_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LoopRealization.units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LoopRealization.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LoopRealization.changeBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PolygonalTransport.right_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.PolygonalTransport.isUnit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentTransport.isUnit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SegmentSolution.isUnit_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.CrossingData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LoopRealization.crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.CrossingData.realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.realization_iff_crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.crossing_of_frames' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.LoopRealization.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.expJ1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.BasisData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.basisA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.basisB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.SC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.basisC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.zeroChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.oneChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.infinityChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.chartRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.rad_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.flipJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.ChartCalc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.selectFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.chart_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.chart_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.ChartWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.ratio_gauged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.assembleChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.calcZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.calcOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.calcInf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.ordinarySet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.globalRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.threeCharts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.RealJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.NormalizedFrames' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.jump_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.jump_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hilbert21.normalizedFrames' depends on axioms: [propext, Classical.choice, Quot.sound]
+Client and #print axioms wall time: 189.95 s
+Coverage: 516/516 declarations
+Observed union: Classical.choice, Quot.sound, propext
+replaying Hilbert21.ColumnOrders
+  leanchecker exit 0, elapsed 26.57 s
+replaying Hilbert21.DiskPicard
+  leanchecker exit 0, elapsed 30.34 s
+replaying Hilbert21.Growth
+  leanchecker exit 0, elapsed 54.94 s
+replaying Hilbert21.HalfPlane
+  leanchecker exit 0, elapsed 27.10 s
+replaying Hilbert21.LeadingBasis
+  leanchecker exit 0, elapsed 24.50 s
+replaying Hilbert21.LocalGauge
+  leanchecker exit 0, elapsed 24.03 s
+replaying Hilbert21.LogFactor
+  leanchecker exit 0, elapsed 32.06 s
+replaying Hilbert21.MatrixCalculus
+  leanchecker exit 0, elapsed 12.04 s
+replaying Hilbert21.MinorRatio
+  leanchecker exit 0, elapsed 8.81 s
+replaying Hilbert21.Obstruction
+  leanchecker exit 0, elapsed 24.70 s
+replaying Hilbert21.Problem
+  leanchecker exit 0, elapsed 33.65 s
+replaying Hilbert21.RationalData
+  leanchecker exit 0, elapsed 24.61 s
+replaying Hilbert21.ThreeCharts
+  leanchecker exit 0, elapsed 9.00 s
+replaying Hilbert21.Transport
+  leanchecker exit 0, elapsed 4.19 s
+PASS
