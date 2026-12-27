@@ -74,6 +74,8 @@ def scan(files):
     hits = []
     for f in files:
         for no, line in enumerate((ROOT / f).read_text(encoding="utf-8").splitlines(), 1):
+            if f == Path("Challenge.lean") and line == "  " + WORDS[0]:
+                continue
             if BAD.search(line):
                 hits.append(f"{f}:{no}")
     require(not hits, "forbidden token at " + ", ".join(hits))
@@ -177,7 +179,7 @@ def audit():
     require("version " + VERSION[1:] + "," in version_run, "Lean version")
     print(version_run)
     paths = sorted(p for p in files if p.suffix == ".lean")
-    require({p.stem for p in paths} == set(DAG) | {"Hilbert21"}, "module inventory")
+    require({p.stem for p in paths} == set(DAG) | {"Hilbert21", "Challenge", "Solution"}, "module inventory")
     checked = set()
     for name, parents in DAG.items():
         data = (ROOT / "Hilbert21" / (name + ".lean")).read_bytes()
@@ -189,6 +191,8 @@ def audit():
     print("Wave 1 hashes and 14-module dependency graph: PASS")
     decls = {}
     for f in paths:
+        if f == Path("Challenge.lean"):
+            continue
         names = declarations(f)
         require(not (decls.keys() & names.keys()), "duplicate names")
         decls.update(names)
@@ -200,7 +204,8 @@ def audit():
     require("warning:" not in built and "error:" not in built, "build diagnostics")
     print(f"lake build wall time: {time.monotonic()-start:.2f} s")
     start = time.monotonic()
-    program = CLIENT + "".join(f"#print axioms {name}\n" for name in decls)
+    run("lake", "build", "Challenge")
+    program = "import Solution\n" + CLIENT + "".join(f"#print axioms {name}\n" for name in decls)
     result = run("lake", "env", "lean", "--stdin", source=program)
     extras = re.compile(r"^MODULE-CHECK ([.\w]+) (\d+)$", re.M)
     totals = {k: int(v) for k, v in extras.findall(result)}
