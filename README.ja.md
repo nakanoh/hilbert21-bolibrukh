@@ -87,17 +87,24 @@ example : ¬ (∀ (A B C : Mat), CompatibleMonodromy A B C →
 
 ## 再検証
 
-Elan と Python 3 を用意した環境で、展開先の `hilbert21-bolibrukh` に移動して実行します。最初のキャッシュ取得は直接 import している Mathlib モジュールとその依存に限定できます。
+Linux 上で Elan、Python 3.11 以上、bubblewrap を用意し、新規に取得したリポジトリで実行します。
+[Challenge.lean](Challenge.lean) は [Problem.lean](Hilbert21/Problem.lean) から必要な定義をそのまま収録し、Mathlib だけを読み込みます。
+2つの定理の主張と [Solution.lean](Solution.lean) の証明は別々にビルドします。
+[comparator.json](comparator.json) は対象定理と許可する3公理を指定し、[formalization.yaml](formalization.yaml) は形式化の範囲と出典を記録しています。
 
 ```bash
-mapfile -t mods < <(awk '/^public import Mathlib[.]/ {print $3}' Hilbert21/*.lean | sort -u)
+python3 scripts/check_submission.py
+sha256sum --check --strict SHA256SUMS
+mapfile -t mods < <(awk '/^public import Mathlib[.]/ {print $3}' Hilbert21/*.lean Challenge.lean | sort -u)
 lake exe cache get "${mods[@]}"
+unset COMPARATOR_BWRAP
+lake comparator --json
 python3 scripts/audit.py
 ```
 
-[scripts/audit.py](scripts/audit.py) は `lake build` を含みます。禁止語は資料・スクリプト・ログも含めて走査し、`.lake`、`.git`、Python のキャッシュを除きます。明示した定理・定義・略記・構造体をソースの名前空間に従って数え、外部から `import Hilbert21` した状態で、各宣言の公理出力と照合します。検査対象の欠落、許可外の公理、コンパイルや再検査の失敗は非零終了になります。
-
-[CI の設定](.github/workflows/ci.yml) は同じ検査を行います。GitHub Actions のリモート実行、リポジトリへの push、PR 作成、Palomar への投稿は行っていません。
+[CI](.github/workflows/ci.yml) は専用の環境で標準 Linux サンドボックスを使って Comparator を実行します。
+証明検査では `lake --wfail build` と Challenge の個別ビルドを行い、使用例と証明側の宣言の依存公理を検査します。
+全17モジュールに対して個別のプロセスで `leanchecker` を実行します。両ジョブで追跡ファイルと SHA-256 を照合します。
 
 ## 出典とライセンス
 
