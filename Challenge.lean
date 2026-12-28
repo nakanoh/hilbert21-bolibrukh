@@ -42,6 +42,12 @@ structure CompatibleMonodromy (A B C : Mat4) : Prop where
   unitC : IsUnit C
   product : A * B * C = 1
 
+-- Keep the first use of the complex numeral 2 in the same declaration
+-- as in Problem so that Lean names its auxiliary proofs consistently.
+/-- Subtract the identity after twisting by the inverse scalar monodromy. -/
+def T (G : Mat4) (α : ℂ) : Mat4 :=
+  Complex.exp (-(2 * (Real.pi : ℂ) * Complex.I * α)) • G - 1
+
 /-! ## The explicit triple -/
 
 /-- First matrix in Example 1, used around 1. -/
