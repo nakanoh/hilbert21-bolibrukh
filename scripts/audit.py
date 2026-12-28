@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Build the project modules, check their public contracts, and report every declaration."""
+import argparse
 import hashlib
 import json
 import re
@@ -14,7 +15,7 @@ REV = "b19a33db3379b26e9dd8e640ee93c4f0548fca0a"
 VERSION = "v4.37.0"
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 WORDS = ("sor" + "ry", "ad" + "mit", "native_" + "decide",
-         "un" + "safe", "ax" + "iom")
+         "un" + "safe", "ax" + "iom", "implemented_" + "by")
 BAD = re.compile(r"\b(?:" + "|".join(map(re.escape, WORDS)) + r")\b")
 DECL = re.compile(r"^(?:@\[[^\]]+\]\s+)*(?:public\s+)?"
                   r"(theorem|lemma|def|abbrev|structure)\s+([^\s(:{\[]+)")
@@ -79,7 +80,7 @@ def scan(files):
             if BAD.search(line):
                 hits.append(f"{f}:{no}")
     require(not hits, "forbidden token at " + ", ".join(hits))
-    print(f"Token scan: {len(files)} files, 5 forbidden words, 0 matches")
+    print(f"Token scan: {len(files)} files, {len(WORDS)} forbidden words, 0 matches outside the Challenge holes")
     for f in files:
         print("  scanned", f)
 
@@ -122,7 +123,7 @@ open Lean in
 run_cmd do
   let env ← getEnv
   for mod in env.header.moduleNames, data in env.header.moduleData do
-    if mod.getRoot == `Hilbert21 then
+    if mod.getRoot == `Hilbert21 || mod == `Solution then
       for decl in data.constNames do
         for dep in (← Lean.collectAxioms decl) do
           unless #[`propext, `Classical.choice, `Quot.sound].contains dep do
@@ -163,7 +164,7 @@ example (Y : ℂ → Mat) (s : Set ℂ) (x : ℂ) (D : Mat) (h : HasDerivWithinA
 """
 
 
-def audit():
+def audit(build=True):
     files = sources()
     scan(files)
     version = (ROOT / "lean-toolchain").read_text().strip()
@@ -198,18 +199,19 @@ def audit():
         decls.update(names)
     require({"Hilbert21." + x for x in MINIMUM} <= decls.keys(), "missing declarations")
     print("Total declarations:", len(decls), dict(Counter(decls.values())))
+    if build:
+        start = time.monotonic()
+        built = run("lake", "--wfail", "build")
+        print(built)
+        require("warning:" not in built and "error:" not in built, "build diagnostics")
+        print(f"lake build wall time: {time.monotonic()-start:.2f} s")
+        run("lake", "build", "Challenge")
     start = time.monotonic()
-    built = run("lake", "build")
-    print(built)
-    require("warning:" not in built and "error:" not in built, "build diagnostics")
-    print(f"lake build wall time: {time.monotonic()-start:.2f} s")
-    start = time.monotonic()
-    run("lake", "build", "Challenge")
     program = "import Solution\n" + CLIENT + "".join(f"#print axioms {name}\n" for name in decls)
     result = run("lake", "env", "lean", "--stdin", source=program)
     extras = re.compile(r"^MODULE-CHECK ([.\w]+) (\d+)$", re.M)
     totals = {k: int(v) for k, v in extras.findall(result)}
-    if set(totals) != {"Hilbert21"} | {"Hilbert21." + n for n in DAG}:
+    if set(totals) != {"Hilbert21", "Solution"} | {"Hilbert21." + n for n in DAG}:
         print(result)
         raise SystemExit("unexpected module inventory")
     require(sum(totals.values()) >= len(decls), "too few kernel declarations")
@@ -232,15 +234,27 @@ def audit():
     print(f"Client and #print axioms wall time: {time.monotonic()-start:.2f} s")
     print(f"Coverage: {len(pairs)}/{len(decls)} declarations")
     print("Observed union:", ", ".join(sorted(used)))
+    print("PASS")
+
+
+def replay():
     # Replay each target in its own process to keep peak memory low.
-    for module in [f'Hilbert21.{p.stem}' for p in paths if p.parent.name == 'Hilbert21']:
+    modules = [".".join(p.with_suffix("").parts) for p in sources() if p.suffix == ".lean"]
+    for module in modules:
         start = time.monotonic()
         output = run("lake", "env", "leanchecker", "--verbose", module)
         require("replaying " + module in output, "no replay for " + module)
         print(output)
         print(f"  leanchecker exit 0, elapsed {time.monotonic()-start:.2f} s")
-    print("PASS")
+    print(f"PASS  leanchecker replayed {len(modules)} modules")
 
 
 if __name__ == "__main__":
-    audit()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--phase", choices=["all", "declarations", "replay"], default="all",
+                        help="Run everything, or check a previously built project")
+    phase = parser.parse_args().phase
+    if phase != "replay":
+        audit(build=phase == "all")
+    if phase != "declarations":
+        replay()
