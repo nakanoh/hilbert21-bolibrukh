@@ -1,0 +1,65 @@
+version: "v0.4"
+
+project:
+  name: "Bolibrukh’s rank-four counterexample to the strong Riemann–Hilbert problem"
+  description: >-
+    We formalize a counterexample to the strong form of Hilbert’s twenty-first
+    problem for Fuchsian systems with singularities at zero, one and infinity.
+    Three explicit invertible complex matrices A, B and C satisfy ABC = I.
+    No choice of four-by-four residues P and Q and invertible initial value X
+    for the system with coefficient P/z + Q/(z − 1) gives the prescribed
+    transports XB, XA and XC along the three specified loops. This disproves
+    the universal realization statement for these loops. The argument uses
+    local column orders, a global ratio of minors and a trace obstruction.
+  authors: ["Hirofumi Nakano"]
+  responsible_maintainers: ["Hirofumi Nakano"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: [math.CV]
+  msc2020: ["34M50", "34M03"]
+
+sources:
+  - title: "Various versions of the Riemann–Hilbert problem for linear differential equations"
+    type: paper
+    relationship: formalizes
+    location: "https://doi.org/10.1070/RM2008v063n04ABEH004547"
+    note: "Gontsov and Poberezhnyi, Russian Mathematical Surveys 63 (2008), Example 1, pp. 616–617. The fixed monodromy matrices come from this example."
+
+status:
+  scope: >-
+    The two named results concern a fixed triple and the corresponding universal
+    statement. The counts cover the proof library and Solution. The independent
+    Challenge contains two statement placeholders for comparison.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Quot.sound, Classical.choice]
+
+automation:
+  methods:
+    - method: agent
+      framework: "OpenAI ChatGPT"
+      tool_setup: "AI-assisted Lean formalization and preparation of the comparison files and CI checks using Lean and Mathlib v4.37.0."
+  notes: "The repository records the staged construction and kernel checks in audit_log.txt. The original model version was not recorded there."
+
+fidelity:
+  divergences: >-
+    Realization is expressed by solutions of the differential equation along
+    specified polygonal loops based at i. The result does not address extra
+    singularities or systems on nontrivial vector bundles.
+
+review:
+  status: unchecked
+  notes: "Automated checks cover public statements, dependencies and proofs. No independent mathematical review is claimed."
+
+alignment:
+  namespace: Hilbert21.Palomar
+  statements:
+    - source: "Example 1, fixed triple"
+      lean: Hilbert21.Palomar.bolibrukh_noRealization
+      module: Solution
+      status: proved
+    - source: "Failure of universal realization for the specified loops"
+      lean: Hilbert21.Palomar.strongRiemannHilbert_false
+      module: Solution
+      status: proved
