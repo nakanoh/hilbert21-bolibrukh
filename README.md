@@ -89,17 +89,28 @@ For the final audit, we extracted the source from the ZIP into a fresh directory
 
 ## Reproducing the checks
 
-With Elan and Python 3 installed, change to the extracted `hilbert21-bolibrukh` directory and run the commands below. The initial cache download can be limited to the directly imported Mathlib modules and their dependencies.
+Use a fresh Git checkout on Linux with Elan, Python 3.11 or later, and bubblewrap.
+[Challenge.lean](Challenge.lean) imports only Mathlib and repeats the relevant
+definitions from [Problem.lean](Hilbert21/Problem.lean). Its two statements
+are compiled separately from the proofs in [Solution.lean](Solution.lean).
+[comparator.json](comparator.json) selects both results and the three allowed
+axioms. [formalization.yaml](formalization.yaml) records scope and provenance.
 
 ```bash
-mapfile -t mods < <(awk '/^public import Mathlib[.]/ {print $3}' Hilbert21/*.lean | sort -u)
+python3 scripts/check_submission.py
+sha256sum --check --strict SHA256SUMS
+mapfile -t mods < <(awk '/^public import Mathlib[.]/ {print $3}' Hilbert21/*.lean Challenge.lean | sort -u)
 lake exe cache get "${mods[@]}"
+unset COMPARATOR_BWRAP
+lake comparator --json
 python3 scripts/audit.py
 ```
 
-[scripts/audit.py](scripts/audit.py) runs `lake build` as part of the audit. It scans for prohibited words in the documentation, scripts, and logs as well as the source, excluding `.lake`, `.git`, and Python caches. It counts explicit theorems, definitions, abbreviations, and structures according to their source namespaces, then compares them with the list of axioms reported for each declaration from an external client using `import Hilbert21`. The script exits with a nonzero status if any audit targets are missing, if any unapproved axioms occur, or if compilation or rechecking fails.
-
-The [CI configuration](.github/workflows/ci.yml) runs the same checks. No remote GitHub Actions run, repository push, pull request, or Palomar submission was made as part of this verification.
+[CI](.github/workflows/ci.yml) runs Comparator in a separate checkout with
+the standard Linux sandbox. The proof job runs `lake --wfail build`, builds
+the Challenge separately, checks the public examples and dependencies of all
+proof declarations, then runs `leanchecker` on each of the 17 modules in its
+own process. Both jobs check the tracked files and their SHA-256 hashes.
 
 ## Sources and license
 
